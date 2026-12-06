@@ -64,9 +64,9 @@ This document outlines the manual testing strategy, API verification checklist, 
 * **Test Steps:**
   1. Send `POST /api/menu-items` (Admin) with `name: "A"` (1 character; minimum required is 2).
   2. Send `POST /api/menu-items` (Admin) with `price: -1` (minimum allowed is 0).
-  3. Send `POST /api/reviews` (User) with `rating: 6` and `rating: 0` (allowed range is 1–5).
+  3. Send two separate `POST /api/reviews requests` (User): one with `rating: 6` and another with `rating: 0` (allowed range is 1–5).
   4. Send `POST /api/reviews` (User) with `comment: "Good"` (4 characters; minimum required is 5).
-* **Expected Result:** All 4 requests are rejected with `400 Bad Request` and descriptive Mongoose validation error messages.
+* **Expected Result:** All 5 requests are rejected with `400 Bad Request` and descriptive Mongoose validation error messages.
 * **Actual Result:** Boundary violations caught cleanly before database insertion.
 * **Status:** Pass
 
