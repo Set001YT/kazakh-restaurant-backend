@@ -1,6 +1,6 @@
 # QA Documentation — Kazakh Restaurant API & Web Application
 
-This document outlines the manual testing strategy, API verification checklist, detailed functional/security test cases, and sample bug reports for the **Kazakh Restaurant Management System** (`web-backend-final-project`).
+This document outlines the manual testing strategy, API verification checklist, detailed functional/security test cases, and sample bug reports for the **Kazakh Restaurant Management System** (`kazakh-restaurant-backend`).
 
 ---
 
