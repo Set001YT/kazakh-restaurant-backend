@@ -390,6 +390,7 @@ This project was thoroughly tested from a QA perspective using both manual testi
    - **4. Reviews** (4 tests)
    - **5. Orders** (7 tests)
    - **6. Admin Promotion** (3 tests)
+> **Note:** All 25 API requests were manually executed and tested using Postman. Responses were checked for expected status codes and data.
 
 ### Test Flow
 
@@ -415,7 +416,7 @@ POST /api/auth/register
 }
 // Copy token from response
 ```
-**Note:** Public registration always assigns the `user` role, regardless of the provided `role` field. The admin account must be created separately for RBAC testing.
+> **Note:** Public registration always assigns the `user` role, regardless of the provided `role` field. The admin account must be created separately for RBAC testing.
 
 **Step 2: Menu Items (Admin)**
 ```json
