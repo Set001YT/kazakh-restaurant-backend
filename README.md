@@ -415,6 +415,7 @@ POST /api/auth/register
 }
 // Copy token from response
 ```
+**Note:** Public registration always assigns the `user` role, regardless of the provided `role` field. The admin account must be created separately for RBAC testing.
 
 **Step 2: Menu Items (Admin)**
 ```json
