@@ -268,8 +268,8 @@ router.put('/reviews/:id', authenticate, updateReview);
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/Set001YT/web-backend-final-project.git
-cd web-backend-final-project
+git clone https://github.com/Set001YT/kazakh-restaurant-backend.git
+cd kazakh-restaurant-backend
 ```
 
 ### 2. Install Dependencies
@@ -578,7 +578,7 @@ Frontend is served from the same backend via `express.static('public')`, so it d
 
 **Application URL:** https://kazakh-restaurant-asset-iglikov.onrender.com/  
 **API Base URL:** https://kazakh-restaurant-asset-iglikov.onrender.com/api  
-**GitHub Repository:** https://github.com/Set001YT/web-backend-final-project
+**GitHub Repository:** https://github.com/Set001YT/kazakh-restaurant-backend
 
 **Test Credentials:**
 - Admin: admin@test.com / admin123
