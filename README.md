@@ -42,6 +42,7 @@ kazakh-menu-api/
 ├── server.js                    # Main entry point
 ├── .env                         # Environment variables (Didn't published for security reasons)
 ├── screenshots/                 # Screenshots of Postman tests
+├── QA_DOCUMENTATION.md          # QA Documentation of the project
 ├── .gitignore
 ├── package.json                 # Dependencies
 ├── Final Project(Admin Promotion).postman_collection.json   # Additional collection of exported tests
@@ -267,8 +268,8 @@ router.put('/reviews/:id', authenticate, updateReview);
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/your-username/kazakh-menu-api.git
-cd kazakh-menu-api
+git clone https://github.com/Set001YT/web-backend-final-project.git
+cd web-backend-final-project
 ```
 
 ### 2. Install Dependencies
@@ -363,19 +364,18 @@ Open `http://localhost:Your_Port` in browser for the interactive Single Page App
 ---
 ## QA Testing
 
-This project was also tested from a QA perspective using Postman.
+This project was thoroughly tested from a QA perspective using both manual testing techniques and API automation in Postman.
 
-- Tested REST API endpoints (GET, POST, PUT, DELETE)
-- Verified HTTP status codes (200, 201, 400, 401, 403)
-- Validated JSON response structure and data correctness
-- Tested authentication (JWT) and role-based access control (RBAC)
-- Covered positive and negative scenarios (valid/invalid input, unauthorized access)
-- Performed testing of core business flows: authentication, menu CRUD, reviews, orders
+- **Full QA Artifacts:** See [QA_DOCUMENTATION.md](./QA_DOCUMENTATION.md) for the complete API verification checklist, detailed functional/RBAC test cases, boundary value analysis, and bug reports.
+- Tested REST API endpoints (`GET`, `POST`, `PUT`, `DELETE`) and verified HTTP status codes (`200`, `201`, `400`, `401`, `403`).
+- Validated JSON response schemas, JWT authentication, and Role-Based Access Control (RBAC).
+- Covered positive and negative scenarios across authentication, menu CRUD, reviews, and order flows.
 
 ### Example Test Scenarios
-- Unauthorized request → 401 Unauthorized
-- User attempting admin action → 403 Forbidden
-- Invalid input data → validation error
+- Unauthorized request → `401 Unauthorized`
+- User attempting admin action → `403 Forbidden`
+- Invalid input data → `400 Bad Request` (validation error)
+
   
 ---
 
@@ -589,11 +589,9 @@ Frontend is served from the same backend via `express.static('public')`, so it d
 
 ## Author
 
-**Name**: Asset Iglikov  
-**Group**: SE-2434  
-**Course**: WEB Technologies 2 (Back End) | Samat Tankeyev  
-**College/University**: Astana IT University (AITU)  
-**Project**: Final Project - Full-Stack Restaurant Management System
+**Name:** Asset Iglikov  
+**Education:** Software Engineering, Astana IT University (AITU)  
+**GitHub:** [Set001YT](https://github.com)
 
 ---
 
