@@ -1,6 +1,7 @@
 # QA Documentation — Kazakh Restaurant API & Web Application
+This document outlines the manual testing strategy, API verification checklist, detailed functional/security test cases, and bug reports for the **Kazakh Restaurant Management System** (`kazakh-restaurant-backend`).
 
-This document outlines the manual testing strategy, API verification checklist, detailed functional/security test cases, and sample bug reports for the **Kazakh Restaurant Management System** (`kazakh-restaurant-backend`).
+> **Postman Collections:** Executable API test collections covering authentication, menu CRUD, reviews, orders, and RBAC (`Kazakh_Menu_API_Final_Project.postman_collection.json` and `Final Project(Admin Promotion).postman_collection.json`) are available in the repository root.
 
 ---
 
@@ -64,7 +65,7 @@ This document outlines the manual testing strategy, API verification checklist, 
 * **Test Steps:**
   1. Send `POST /api/menu-items` (Admin) with `name: "A"` (1 character; minimum required is 2).
   2. Send `POST /api/menu-items` (Admin) with `price: -1` (minimum allowed is 0).
-  3. Send two separate `POST /api/reviews requests` (User): one with `rating: 6` and another with `rating: 0` (allowed range is 1–5).
+  3. Send two separate `POST /api/reviews` requests (User): one with `rating: 6` and another with `rating: 0` (allowed range is 1–5).
   4. Send `POST /api/reviews` (User) with `comment: "Good"` (4 characters; minimum required is 5).
 * **Expected Result:** All 5 requests are rejected with `400 Bad Request` and descriptive Mongoose validation error messages.
 * **Actual Result:** Boundary violations caught cleanly before database insertion.
@@ -72,7 +73,7 @@ This document outlines the manual testing strategy, API verification checklist, 
 
 ---
 
-## 3. Sample Bug Reports
+## 3. Bug Reports
 
 ### BUG-01: Empty Items Array Accepted on Order Creation
 * **Severity:** Major
